@@ -1,0 +1,849 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <title>Title</title>
+    </head>
+    <body>
+ 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>FAIZ AHMED | Cybersecurity Expert</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+:root {
+  --red: #D92332;
+  --black: #171717;
+  --white: #fff;
+  --gray: #666;
+  --light: #f5f5f5;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: white;
+  color: var(--black);
+  overflow-x: hidden;
+}
+
+/* HEADER */
+
+header {
+  background: white;
+  padding: 20px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  box-shadow: 0 2px 15px #00000012;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: 900;
+}
+
+.logo span {
+  color: var(--red);
+}
+
+nav {
+  display: flex;
+  gap: 22px;
+}
+
+nav a {
+  color: #222;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 700;
+  transition: .3s;
+}
+
+nav a:hover {
+  color: var(--red);
+}
+
+/* MARQUEE */
+
+.marquee {
+  background: var(--red);
+  color: white;
+  padding: 17px;
+  overflow: hidden;
+  white-space: nowrap;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.marquee span {
+  display: inline-block;
+  animation: scroll 22s linear infinite;
+}
+
+/* HERO */
+
+.hero {
+  min-height: 650px;
+  padding: 75px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  background: radial-gradient(circle at 85% 40%, #ffe5e7, white 50%);
+}
+
+.hero-content {
+  flex: 1;
+  animation: appear 1s ease;
+}
+
+.tag {
+  color: var(--red);
+  letter-spacing: 3px;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.hero h1 {
+  font-size: clamp(40px, 6vw, 75px);
+  font-weight: 900;
+  line-height: 1.1;
+  margin: 22px 0;
+}
+
+.hero h1 span {
+  color: var(--red);
+}
+
+.hero p {
+  max-width: 550px;
+  line-height: 1.9;
+  color: var(--gray);
+}
+
+.btn {
+  display: inline-block;
+  background: var(--red);
+  color: white;
+  text-decoration: none;
+  padding: 15px 25px;
+  border-radius: 5px;
+  margin: 25px 8px 0 0;
+  font-size: 13px;
+  font-weight: 800;
+  transition: .3s;
+}
+
+.btn:hover {
+  background: var(--black);
+  transform: translateY(-4px);
+}
+
+.outline {
+  background: white;
+  border: 2px solid var(--red);
+  color: var(--red);
+}
+
+/* HACKER IMAGE */
+
+.hacker-image {
+  flex: 1;
+  max-width: 480px;
+  text-align: center;
+}
+
+.hacker-image img {
+  width: 100%;
+  height: 440px;
+  object-fit: contain;
+  animation: float 4s ease-in-out infinite;
+  filter: drop-shadow(0 15px 20px #D9233230);
+}
+
+.image-label {
+  background: var(--black);
+  color: white;
+  padding: 14px;
+  border-radius: 5px;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.image-label span {
+  color: #ff4050;
+}
+
+/* SECTIONS */
+
+section:not(.hero) {
+  padding: 85px 7%;
+}
+
+.title {
+  text-align: center;
+  font-size: 38px;
+  font-weight: 900;
+  margin-bottom: 45px;
+}
+
+.title span {
+  color: var(--red);
+}
+
+/* ABOUT */
+
+.about {
+  background: var(--light);
+  text-align: center;
+}
+
+.about p {
+  max-width: 800px;
+  margin: auto;
+  color: #555;
+  line-height: 2;
+}
+
+/* SERVICES */
+
+.services {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 22px;
+}
+
+.service {
+  padding: 35px 25px;
+  border: 1px solid #eee;
+  border-radius: 12px;
+  transition: .3s;
+}
+
+.service:hover {
+  transform: translateY(-8px);
+  border-color: var(--red);
+  box-shadow: 0 15px 35px #D9233215;
+}
+
+.service i {
+  font-size: 35px;
+  color: var(--red);
+  margin-bottom: 20px;
+}
+
+.service h3 {
+  margin-bottom: 15px;
+}
+
+.service p {
+  color: var(--gray);
+  line-height: 1.8;
+}
+
+/* PORTFOLIO */
+
+.portfolio {
+  background: var(--light);
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 18px;
+}
+
+.gallery img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 12px;
+  border: 2px solid white;
+  transition: .4s;
+  cursor: pointer;
+}
+
+.gallery img:hover {
+  transform: scale(1.05);
+  border-color: var(--red);
+  box-shadow: 0 10px 25px #D9233230;
+}
+
+/* CONTACT */
+
+.contact {
+  text-align: center;
+}
+
+.contact p {
+  margin: 15px;
+  color: var(--gray);
+}
+
+.contact i {
+  color: var(--red);
+  margin-right: 8px;
+}
+
+/* FOOTER */
+
+footer {
+  background: #171717;
+  color: white;
+  padding: 35px 15px;
+  text-align: center;
+  line-height: 2;
+}
+
+footer span {
+  color: var(--red);
+}
+
+/* WHATSAPP */
+
+.whatsapp {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  width: 62px;
+  height: 62px;
+  background: #25D366;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  border-radius: 50%;
+  text-decoration: none;
+  box-shadow: 0 5px 25px #25D36677;
+  animation: pulse 1.5s infinite;
+  z-index: 9999;
+}
+
+/* ANIMATIONS */
+
+@keyframes float {
+  0%,100% { transform: translateY(0); }
+  50% { transform: translateY(-15px); }
+}
+
+@keyframes pulse {
+  50% { transform: scale(1.12); }
+}
+
+@keyframes scroll {
+  from { transform: translateX(100%); }
+  to { transform: translateX(-100%); }
+}
+
+@keyframes appear {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* MOBILE */
+
+@media(max-width:750px) {
+  header {
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  nav {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+  }
+
+  nav a {
+    font-size: 11px;
+  }
+
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero p {
+    margin: auto;
+  }
+
+  .hacker-image {
+    width: 100%;
+  }
+
+  .hacker-image img {
+    height: 320px;
+  }
+
+  .gallery {
+    grid-template-columns: repeat(2,1fr);
+  }
+
+  .title {
+    font-size: 30px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<header>
+  <div class="logo">FAIZ<span>.</span></div>
+
+  <nav>
+    <a href="#home">HOME</a>
+    <a href="#about">ABOUT</a>
+    <a href="#services">SERVICES</a>
+    <a href="#portfolio">PORTFOLIO</a>
+    <a href="#contact">CONTACT</a>
+  </nav>
+</header>
+
+<!-- MOVING MARQUEE -->
+
+<div class="marquee">
+  <span>
+  FAIZ AHMED ✦ CYBERSECURITY ✦ ETHICAL HACKING
+  ✦ WEB SECURITY ✦ DIGITAL PROTECTION ✦
+  </span>
+</div>
+
+<!-- HERO SECTION -->
+
+<section class="hero" id="home">
+
+  <div class="hero-content">
+
+    <div class="tag">WELCOME TO MY DIGITAL WORLD</div>
+
+    <h1>
+      FAIZ <span>AHMED</span><br>
+      CYBERSECURITY EXPERT
+    </h1>
+
+    <p>
+      Protecting the digital world with ethical hacking,
+      advanced security knowledge and professional
+      cybersecurity solutions.
+    </p>
+
+    <a href="#portfolio" class="btn">VIEW PORTFOLIO →</a>
+    <a href="#contact" class="btn outline">HIRE ME</a>
+
+  </div>
+
+  <div class="hacker-image">
+
+    <!-- Replace with your own hacker portrait -->
+    <img src="https://images.unsplash.com/photo-1544890225-2f3faec4cd60?ixid=M3w3Nzk0OTl8MHwxfHNlYXJjaHw5fHxoYWNraW5nfGVufDF8fHx8MTc5Mzg4Njk1NHww&amp;ixlib=rb-4.1.0&amp;w=1080&amp;q=80&amp;fit=max&amp;fm=jpg&amp;cs=tinysrgb" alt="Faiz Ahmed Cybersecurity Hacker">
+
+    <div class="image-label">
+      <span>●</span> SECURITY MODE ACTIVE
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ABOUT SECTION -->
+
+<section class="about" id="about">
+
+  <h2 class="title">ABOUT <span>ME</span></h2>
+
+  <p>
+    Hello! I'm Faiz Ahmed, a cybersecurity enthusiast
+    passionate about ethical hacking, digital protection,
+    website security and technology. My mission is to
+    help businesses and individuals build a safer
+    digital environment through responsible security.
+  </p>
+
+</section>
+
+<!-- SERVICES -->
+
+<section id="services">
+
+  <h2 class="title">MY <span>SERVICES</span></h2>
+
+  <div class="services">
+
+    <div class="service">
+      <i class="fas fa-shield-halved"></i>
+      <h3>WEB SECURITY</h3>
+      <p>Website security reviews and protection.</p>
+    </div>
+
+    <div class="service">
+      <i class="fas fa-user-secret"></i>
+      <h3>ETHICAL HACKING</h3>
+      <p>Authorized security testing and assessments.</p>
+    </div>
+
+    <div class="service">
+      <i class="fas fa-network-wired"></i>
+      <h3>NETWORK SECURITY</h3>
+      <p>Network protection and security reviews.</p>
+    </div>
+
+    <div class="service">
+      <i class="fas fa-lock"></i>
+      <h3>CYBER CONSULTING</h3>
+      <p>Professional security guidance and advice.</p>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- PORTFOLIO WITH 16 ONLINE IMAGES -->
+
+<section class="portfolio" id="portfolio">
+
+  <h2 class="title">MY <span>PORTFOLIO</span></h2>
+
+  <div class="gallery">
+
+    <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=600" alt="Cybersecurity">
+    <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=600" alt="Technology">
+    <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=600" alt="Programming">
+    <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=600" alt="Computer hardware">
+
+    <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=600" alt="Digital security">
+    <img src="https://images.unsplash.com/photo-1666875758412-5957b60d7969?ixid=M3w3Nzk0OTl8MHwxfHNlYXJjaHwxN3x8aGFja2luZ3xlbnwxfHx8fDE3OTM4ODY5NTR8MA&amp;ixlib=rb-4.1.0&amp;w=1080&amp;q=80&amp;fit=max&amp;fm=jpg&amp;cs=tinysrgb" alt="Technology team">
+    <img src="https://images.unsplash.com/photo-1631624210938-539575f92e3c?ixid=M3w3Nzk0OTl8MHwxfHNlYXJjaHwyMHx8aGFja2luZ3xlbnwxfHx8fDE3OTM4ODY5NTR8MA&amp;ixlib=rb-4.1.0&amp;w=1080&amp;q=80&amp;fit=max&amp;fm=jpg&amp;cs=tinysrgb" alt="Digital network">
+    <img src="https://images.unsplash.com/photo-1504639725590-34d0984388bd?w=600" alt="Coding">
+
+    <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=600" alt="Cyber matrix">
+    <img src="https://images.unsplash.com/photo-1535223289827-42f1e9919769?w=600" alt="Digital technology">
+    <img src="https://images.unsplash.com/photo-1510511459019-5dda7724fd87?w=600" alt="Computer workspace">
+    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600" alt="Web development">
+
+    <img src="https://images.unsplash.com/photo-1563206767-5b18f218e8de?ixid=M3w3Nzk0OTl8MHwxfHNlYXJjaHw0fHxoYWNraW5nfGVufDF8fHx8MTc5Mzg4Njk1NHww&amp;ixlib=rb-4.1.0&amp;w=1080&amp;q=80&amp;fit=max&amp;fm=jpg&amp;cs=tinysrgb" alt="IT workspace">
+    <img src="https://images.unsplash.com/photo-1662638600476-d563fffbb072?ixid=M3w3Nzk0OTl8MHwxfHNlYXJjaHw4fHxoYWNraW5nfGVufDF8fHx8MTc5Mzg4Njk1NHww&amp;ixlib=rb-4.1.0&amp;w=1080&amp;q=80&amp;fit=max&amp;fm=jpg&amp;cs=tinysrgb" alt="Digital work">
+    <img src="https://images.unsplash.com/photo-1542831371-29b0f74f9713?ixid=M3w3Nzk0OTl8MHwxfHNlYXJjaHw1fHxoYWNraW5nfGVufDF8fHx8MTc5Mzg4Njk1NHww&amp;ixlib=rb-4.1.0&amp;w=1080&amp;q=80&amp;fit=max&amp;fm=jpg&amp;cs=tinysrgb" alt="Servers">
+    <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=600" alt="Programming code">
+
+  </div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+  <h2 class="title">CONTACT <span>ME</span></h2>
+
+  <p><i class="fas fa-envelope"></i>
+  your-email@example.com</p>
+
+  <p><i class="fas fa-location-dot"></i> Pakistan</p>
+
+  <p>Have a project? Let's work together!</p>
+
+  <a
+    class="btn"
+    href="https://wa.me/923001234567?text=Hello%20Faiz%2C%20I%20want%20to%20discuss%20a%20project."
+    target="_blank">
+    ORDER NOW →
+  </a>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+  <h2>FAIZ<span> AHMED</span></h2>
+
+  <p>CYBERSECURITY SPECIALIST</p>
+
+  <p>Protecting Tomorrow's Digital World.</p>
+
+  <p>© 2026 All Rights Reserved.</p>
+
+</footer>
+
+<!-- FLOATING WHATSAPP -->
+
+<a
+  class="whatsapp"
+  href="https://wa.me/923001234567"
+  target="_blank"
+  aria-label="Contact Faiz Ahmed on WhatsApp">
+
+  <i class="fab fa-whatsapp"></i>
+
+</a>
+
+</body>
+</html>
+   
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    </body>
+</html>
